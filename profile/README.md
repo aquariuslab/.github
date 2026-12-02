@@ -1,9 +1,22 @@
-[aquarius♒︎lab](https://aquariuslab.org)
+# aquarius♒︎lab
 
-aquarius / exact reading and writing in a closed circulation / [aquariuslab.org](https://aquariuslab.org) · [aquariuslab/aquarius](https://github.com/aquariuslab/aquarius)
+boundary-locked reversible computing across silicon, WebGPU particles, and monocrystalline sapphire. all four build stages share one exact Theorem A18(c) quotient spine, proved across `148` Lean 4.35.0 declarations (`18` modules, zero `sorry`, standard axioms alone).
 
-visualizer / the circulation rendered live from the paper's equations / [visualizer.aquariuslab.org](https://visualizer.aquariuslab.org)
+```text
+  stock GPUs today (measured)   ──► flat 22.04 mJ pass · 15-order CRT scaling (4.76e10 TOPS/W)
+                                    57.585 bits/particle · 5,784 / 11,355 TOPS/W EPFL twenty
+  live browser WebGPU           ──► Prototype 1.5.0 + cold 57.7 s RV32IMA Linux 6.5.12 boot
+  benchtop PMMA ring (CAD)      ──► 240 x 80 mm D12 ring (c=0.10, K=936.50, ready for lab fab)
+  sapphire resonator (300 K sim) ─► 11.7M TOPS/W gate · 23,400 TOPS/W INT8 (6.7M x Tesla T4)
+```
 
-human value contribution / [hvc.aquariuslab.org](https://hvc.aquariuslab.org)
+## surfaces
 
-mathematics / the papers and their lean proofs / [lmtlssss/math](https://github.com/lmtlssss/math)
+- **paper 1.8.0** · `doi:10.5281/zenodo.24756098` · [aquariuslab.org](https://aquariuslab.org)
+- **research ledger & receipts** · [aquariuslab.org/research](https://aquariuslab.org/research)
+- **headless max-capacity particle computer** · [computer.aquariuslab.org](https://computer.aquariuslab.org)
+- **live 3D prototype 1.5.0 visualizer** · [visualizer.aquariuslab.org](https://visualizer.aquariuslab.org)
+- **aquariusmark hardware benchmarks** · [bench.aquariuslab.org](https://bench.aquariuslab.org)
+- **open engine, cad & proofs** · [aquariuslab/aquarius](https://github.com/aquariuslab/aquarius)
+- **mathematics & lean 4 archive** · [lmtlssss/math](https://github.com/lmtlssss/math)
+- **human value contribution & prosperity** · [hvcp.aquariuslab.org](https://hvcp.aquariuslab.org)
