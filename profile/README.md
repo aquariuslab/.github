@@ -1,6 +1,6 @@
 # aquarius♒︎lab
 
-boundary-locked reversible computing across silicon, WebGPU particles, and monocrystalline sapphire. all four build stages share one exact Theorem A18(c) quotient spine, proved across `274` Lean 4.35.0 declarations (`21` modules, Theorems `A0–A25`, zero `sorry`, standard axioms alone).
+boundary-locked reversible computing across silicon, WebGPU particles, and monocrystalline sapphire. all four build stages share one exact Theorem A18(c) quotient spine, proved across `290` Lean 4.35.0 declarations (`22` modules, Theorems `A0–A26`, zero `sorry`, standard axioms alone).
 
 ```text
   stock GPUs today (measured)   ──► flat 22.04 mJ pass · 15-order CRT scaling (4.76e10 TOPS/W)
@@ -12,10 +12,10 @@ boundary-locked reversible computing across silicon, WebGPU particles, and monoc
 
 ## surfaces
 
-- **paper 2.1.0** · `concept doi:10.5281/zenodo.24620018` · [aquariuslab.org](https://aquariuslab.org)
+- **paper 2.2.0** · `concept doi:10.5281/zenodo.24620018` · [aquariuslab.org](https://aquariuslab.org)
 - **research ledger & receipts** · [aquariuslab.org/research](https://aquariuslab.org/research)
 - **headless max-capacity particle computer** · [computer.aquariuslab.org](https://computer.aquariuslab.org)
-- **live 3D prototype 1.5.0 visualizer** · [visualizer.aquariuslab.org](https://visualizer.aquariuslab.org)
+- **live 3D prototype 1.5.0 visualizer** · [visualizer.aquariuslab.org](https://visualizer.aquariuslab.org) · [aquariuslab/visualizer](https://github.com/aquariuslab/visualizer)
 - **aquariusmark hardware benchmarks** · [bench.aquariuslab.org](https://bench.aquariuslab.org)
 - **open engine, cad & proofs** · [aquariuslab/aquarius](https://github.com/aquariuslab/aquarius)
 - **mathematics & lean 4 archive** · [lmtlssss/math](https://github.com/lmtlssss/math)
