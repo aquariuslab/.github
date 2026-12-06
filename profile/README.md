@@ -1,6 +1,6 @@
 # aquarius♒︎lab
 
-boundary-locked reversible computing across silicon, WebGPU particles, and monocrystalline sapphire. all four build stages share one exact Theorem A18(c) quotient spine, proved across `159` Lean 4.35.0 declarations (`19` modules, zero `sorry`, standard axioms alone).
+boundary-locked reversible computing across silicon, WebGPU particles, and monocrystalline sapphire. all four build stages share one exact Theorem A18(c) quotient spine, proved across `274` Lean 4.35.0 declarations (`21` modules, Theorems `A0–A25`, zero `sorry`, standard axioms alone).
 
 ```text
   stock GPUs today (measured)   ──► flat 22.04 mJ pass · 15-order CRT scaling (4.76e10 TOPS/W)
@@ -12,7 +12,7 @@ boundary-locked reversible computing across silicon, WebGPU particles, and monoc
 
 ## surfaces
 
-- **paper 1.9.0** · `doi:10.5281/zenodo.24807975` · [aquariuslab.org](https://aquariuslab.org)
+- **paper 2.1.0** · `concept doi:10.5281/zenodo.24620018` · [aquariuslab.org](https://aquariuslab.org)
 - **research ledger & receipts** · [aquariuslab.org/research](https://aquariuslab.org/research)
 - **headless max-capacity particle computer** · [computer.aquariuslab.org](https://computer.aquariuslab.org)
 - **live 3D prototype 1.5.0 visualizer** · [visualizer.aquariuslab.org](https://visualizer.aquariuslab.org)
@@ -20,3 +20,4 @@ boundary-locked reversible computing across silicon, WebGPU particles, and monoc
 - **open engine, cad & proofs** · [aquariuslab/aquarius](https://github.com/aquariuslab/aquarius)
 - **mathematics & lean 4 archive** · [lmtlssss/math](https://github.com/lmtlssss/math)
 - **human value contribution & prosperity** · [hvcp.aquariuslab.org](https://hvcp.aquariuslab.org)
+- **connected protocol stack** · [softspace](https://github.com/colony-technology/softspace) · [httpc](https://github.com/colony-technology/httpc) · [pricklypair](https://github.com/colony-technology/pricklypair) · [minefield](https://github.com/colony-technology/minefield) · [particleaccelerator](https://github.com/colony-technology/particleaccelerator) · [frac](https://github.com/colony-technology/frac)
