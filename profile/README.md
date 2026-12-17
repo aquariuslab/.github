@@ -1,23 +1,20 @@
 # aquarius♒︎lab
 
-boundary-locked reversible computing across silicon, WebGPU particles, and monocrystalline sapphire. all four build stages share one exact Theorem A18(c) quotient spine, proved across `290` Lean 4.35.0 declarations (`22` modules, Theorems `A0–A26`, zero `sorry`, standard axioms alone).
-
-```text
-  stock GPUs today (measured)   ──► flat 22.04 mJ pass · 15-order CRT scaling (4.76e10 TOPS/W)
-                                    57.585 bits/particle · 5,784 / 11,355 TOPS/W EPFL twenty
-  live browser WebGPU           ──► Prototype 1.5.0 + cold 57.7 s RV32IMA Linux 6.5.12 boot
-  benchtop PMMA ring (CAD)      ──► 240 x 80 mm D12 ring (c=0.10, K=936.50, ready for lab fab)
-  sapphire resonator (300 K sim) ─► 11.7M TOPS/W gate · 23,400 TOPS/W INT8 (6.7M x Tesla T4)
-```
+boundary-locked reversible computing across silicon, webgpu particles, and monocrystalline sapphire. all four build stages share one exact theorem a18(c) quotient spine, proved across `290` lean 4.35.0 declarations (`22` modules, theorems `A0-A26`, zero `sorry`, standard axioms alone).
 
 ## surfaces
 
 - **paper 2.2.0** · `concept doi:10.5281/zenodo.24620018` · [aquariuslab.org](https://aquariuslab.org)
 - **research ledger & receipts** · [aquariuslab.org/research](https://aquariuslab.org/research)
-- **headless max-capacity particle computer** · [computer.aquariuslab.org](https://computer.aquariuslab.org)
-- **live 3D prototype 1.5.0 visualizer** · [visualizer.aquariuslab.org](https://visualizer.aquariuslab.org) · [aquariuslab/visualizer](https://github.com/aquariuslab/visualizer)
+- **aquarius computer** · [computer.aquariuslab.org](https://computer.aquariuslab.org) · [aquariuslab/computer](https://github.com/aquariuslab/computer)
+- **water demo** · [water.aquariuslab.org](https://water.aquariuslab.org) · [aquariuslab/water](https://github.com/aquariuslab/water)
+- **brot demo** · [brot.aquariuslab.org](https://brot.aquariuslab.org) · [aquariuslab/brot](https://github.com/aquariuslab/brot)
+- **beach demo** · [beach.aquariuslab.org](https://beach.aquariuslab.org) · [aquariuslab/beach](https://github.com/aquariuslab/beach)
+- **boot (linux 6.5.12 rv32ima)** · [boot.aquariuslab.org](https://boot.aquariuslab.org)
 - **aquariusmark hardware benchmarks** · [bench.aquariuslab.org](https://bench.aquariuslab.org)
-- **open engine, cad & proofs** · [aquariuslab/aquarius](https://github.com/aquariuslab/aquarius)
+- **plato (`v3.2.0`)** · [colonytech/plato](https://github.com/colonytech/plato) · [aquariuslab.org/blog/plato-from-inference-to-innerface](https://aquariuslab.org/blog/plato-from-inference-to-innerface)
+- **jolt (`v1.0.0`)** · [colony-technology/jolt](https://github.com/colony-technology/jolt) · [aquariuslab.org/blog/jolt-from-warehouse-to-generator](https://aquariuslab.org/blog/jolt-from-warehouse-to-generator)
 - **mathematics & lean 4 archive** · [lmtlssss/math](https://github.com/lmtlssss/math)
 - **human value contribution & prosperity** · [hvcp.aquariuslab.org](https://hvcp.aquariuslab.org)
-- **connected protocol stack** · [softspace](https://github.com/colony-technology/softspace) · [httpc](https://github.com/colony-technology/httpc) · [pricklypair](https://github.com/colony-technology/pricklypair) · [minefield](https://github.com/colony-technology/minefield) · [particleaccelerator](https://github.com/colony-technology/particleaccelerator) · [frac](https://github.com/colony-technology/frac)
+- **donate** · [aquariuslab.org/donate](https://aquariuslab.org/donate)
+- **connected protocol stack** · [softspace](https://github.com/colonytech/softspace) · [pbit](https://github.com/colonytech/pbit) · [httpc](https://github.com/colonytech/httpc) · [pricklypair](https://github.com/colonytech/pricklypair) · [minefield](https://github.com/colonytech/minefield) · [denserender](https://github.com/colonytech/denserender) · [frac](https://github.com/colonytech/frac)
