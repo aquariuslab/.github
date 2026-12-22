@@ -2,7 +2,7 @@
 
 theorem a18(c) shows that two media compute the same map when their encoders, dynamics and readouts agree on a common quotient. the lab studies that condition in silicon, webgpu particle engines and models of monocrystalline sapphire.
 
-the combined aquarius and pulsar proofs contain `659` lean 4.35.0 theorems and lemmas (`42` files, `aquarius 2.2.2` theorems `a0-a27` plus `pulsar_spec.lean` and `kinetic_school.lean`, zero `sorry`, standard axioms alone).
+the [pulsar 1.0.0 release](https://github.com/aquariuslab/pulsar/tree/0db53aebb83324ff31d85c77280a76dac56b9aee) records `659` theorem and lemma entries across the aquarius and pulsar proof trees in lean 4.35.0 (`42` files, `aquarius 2.2.2` theorems `a0-a27` plus `pulsar_spec.lean` and `kinetic_school.lean`, zero `sorry`, standard axioms alone).
 
 ## research
 
